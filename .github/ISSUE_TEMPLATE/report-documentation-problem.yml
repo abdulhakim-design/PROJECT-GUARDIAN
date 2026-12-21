@@ -1,0 +1,28 @@
+name: Report a documentation problem
+description: Report unclear, inaccurate, or outdated project documentation
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include personal data, credentials, private keys, recovery phrases, or confidential material.
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+      placeholder: e.g. MANIFESTO.md — Human agency
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is unclear or incorrect?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+    validations:
+      required: false
