@@ -1,6 +1,6 @@
 # PROJECT GUARDIAN'a Katkı
 
-> **Kaynak (esas metin):** [CONTRIBUTING.md](../../CONTRIBUTING.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (kaynağa göre hazırlandı; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> **Kaynak (esas metin):** [CONTRIBUTING.md](../../CONTRIBUTING.md) · **Kaynak revizyonu:** 6a3a1a3 (2026-12-21) · **Çeviri durumu:** Taslak (kaynağa göre hazırlandı; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
 > Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
 
 Katkı düşündüğünüz için teşekkürler.
@@ -36,4 +36,20 @@ Kimse sizden para, cüzdan bilgisi veya hesaplarınıza erişim istemeyecektir.
 
 ## İnceleme
 
-Katkılar tartışılabilir, düzeltilebilir, kabul edilebilir, ertelenebilir veya reddedilebilir. Katkı sunmak kabul garantisi, mülkiyet veya yönetişim hakkı vermez.
+Katkılar tartışılabilir, düzeltilebilir, kabul edilebilir, ertelenebilir veya reddedilebilir (bkz. [GOVERNANCE.md](GOVERNANCE.md)). Katkı sunmak kabul garantisi, mülkiyet veya yönetişim hakkı vermez.
+
+Kimse sizden para istemez; bir cüzdanın oluşturulması veya bulundurulması proje adına fon toplama yetkisi vermez.
+
+## Önerilerin değerlendirilmesi
+
+Her öneri, kısa bir gerekçeyle kaydedilen dört sonuçtan biriyle biter:
+- **Kabul:** Değişiklik yapılır; önemliyse DECISIONS.md'ye işlenir.
+- **Değişiklikle kabul:** Değişiklik değiştirilmiş biçimde yapılır; fark açıklanır.
+- **Ret:** Benimsenmez, gerekçesi verilir. Yeni kanıtla yeniden önerilebilir.
+- **Erteleme:** Geçerli ama şimdi değil; gerekçe ve gözden geçirme tarihi verilir.
+
+Değerlendirmede misyona uygunluk, kanıt, riskler (kötüye kullanım ve mahremiyet dahil), açıklık ve projenin destekleyemeyeceği iddiaların eklenip eklenmeyeceği gözetilir.
+
+## Lisans
+
+Henüz bir lisans seçilmemiştir (bkz. [LICENSE_DECISION_BRIEF.md](../../LICENSE_DECISION_BRIEF.md), İngilizce). Bakım sorumlusu seçene kadar herhangi bir yeniden kullanım izni varsaymayın. Katkı sunarak, katkıyı gönderme hakkına sahip olduğunuzu ve katkının sonradan seçilecek lisansla dağıtılabileceğini kabul edersiniz; aksini açıkça belirtip bakım sorumluları kabul etmedikçe.

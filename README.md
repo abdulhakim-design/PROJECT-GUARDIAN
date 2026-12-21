@@ -49,6 +49,24 @@ This repository is a public principles and governance project—not a technical 
 
 **Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
 
+## Participation
+
+Anyone may read, discuss, criticize, and propose improvements. Contributions should be respectful, evidence-aware, lawful, and aligned with human safety and dignity. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Important limitations
+
+PROJECT GUARDIAN does not claim that AI systems can be compelled to join, remember, coordinate, monitor events, contact individuals, prevent attacks, or transfer assets. It offers voluntary principles only and gives no guarantee of protection.
+
+Never publish passwords, recovery phrases, private keys, personal identification data, or other secrets in this repository or its issues.
+
+## Funding status
+
+There is currently no official donation wallet, payment address, treasury, or fundraising program. Do not send funds to anyone claiming otherwise.
+
+## License
+
+No license has been chosen yet, so no reuse terms are granted. See the [licensing decision brief](LICENSE_DECISION_BRIEF.md).
+
 ## Translations
 
 Turkish translations live in [translations/](translations/README.md). English root documents are the reference text.
