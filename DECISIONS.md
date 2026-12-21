@@ -10,9 +10,9 @@ This file records significant project decisions and their rationale.
 
 **Boundaries:** The project does not claim technical enforcement, universal AI control, guaranteed protection, or authority over third parties.
 
-## 2026-12-21 — Record existing policy positions (maintainer to confirm)
+## 2026-12-21 — Record existing policy positions (confirmed by maintainer)
 
-These entries record positions already stated in published documents. They were written during the repository audit. They are not new decisions, and the maintainer should confirm or amend them.
+These entries record positions already stated in published documents. They were written during the repository audit, are not new decisions, and were confirmed by the maintainer on 2026-12-21.
 
 - **No fundraising for now:** no wallet, treasury, donation page, token, or contract. Any change needs a public governance decision, custody and reporting rules, fraud safeguards, and qualified legal and accounting review first. (See FINANCIAL.md.)
 - **English is the reference text:** Turkish and other translations are conveniences and carry source metadata. (See translations/README.md.)
