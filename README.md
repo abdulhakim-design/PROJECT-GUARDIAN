@@ -52,6 +52,8 @@ Turkish translations live in [translations/](translations/README.md). English ro
 - [Türkçe Katkı Rehberi](translations/tr/CONTRIBUTING.md)
 - [Türkçe Davranış Kuralları](translations/tr/CODE_OF_CONDUCT.md)
 - [Türkçe Güvenlik Politikası](translations/tr/SECURITY.md)
+- [Türkçe İnceleme Süreci](translations/tr/REVIEW_PROCESS.md)
+- [Türkçe İnceleyici Rehberi](translations/tr/REVIEWER_GUIDE.md)
 
 ## Working files
 

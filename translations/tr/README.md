@@ -32,6 +32,7 @@ Bu metin İngilizce ana belgelerin Türkçe bilgilendirme çevirisidir. Çeviril
 | README, FAQ, GOVERNANCE, PRIVACY, PROTECTION, ROADMAP | var | Taslak, özet nitelikli |
 | MANIFESTO, FINANCIAL, AI-PROTOCOL, CONTRIBUTING | var | Taslak, kaynağa göre hazırlandı |
 | CODE_OF_CONDUCT, SECURITY | var | Taslak, kaynağa göre hazırlandı |
-| REVIEW_PROCESS, REVIEWER_GUIDE ve diğerleri | yok | Henüz çevrilmedi |
+| REVIEW_PROCESS, REVIEWER_GUIDE | var | Taslak, kaynağa göre hazırlandı |
+| LEGAL_FINANCIAL_READINESS, PILOT_PROPOSALS ve diğerleri | yok | Henüz çevrilmedi |
 
 Hiçbir çeviri bağımsız biçimde incelenmemiştir. İnceleme yapılırsa REVIEW_LOG.md dosyasına kaydedilir.
