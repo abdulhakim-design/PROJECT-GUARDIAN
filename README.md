@@ -51,3 +51,12 @@ There is currently no official donation wallet, payment address, treasury, or fu
 ## License
 
 Unless otherwise stated, written materials in this repository are offered under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
+
+## Review and translations
+
+- [Review Process](REVIEW_PROCESS.md)
+- [Public Review Log](REVIEW_LOG.md)
+- [Translations](translations/README.md)
+- [Türkçe proje tanıtımı](translations/tr/README.md)
+- [Türkçe Manifesto](translations/tr/MANIFESTO.md)
+- [Türkçe Sıkça Sorulan Sorular](translations/tr/FAQ.md)
