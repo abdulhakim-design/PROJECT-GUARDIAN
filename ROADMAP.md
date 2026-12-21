@@ -11,9 +11,10 @@ This roadmap is directional, not a promise of delivery.
 ## Phase 2 — Clarity and review (partially complete)
 - [x] Publish a public FAQ explaining the project's scope and limitations.
 - [x] Create a transparent proposal and decision log.
-- [x] Publish Turkish introductory and core principle documents.
+- [x] Publish Turkish introductory and core principle documents (draft status; see [translations/tr/README.md](translations/tr/README.md)).
+- [x] Publish a reviewer guide, legal/financial question checklist, and pilot proposals (documents only).
 - [x] Publish a public review process and review-log template.
-- [ ] Complete a cross-document consistency review.
+- [x] Complete an internal cross-document consistency audit (2026-12-21, performed by the maintainer's AI assistant, not an independent review).
 - [ ] Invite independent external reviewers; no independent review is yet recorded.
 
 ## Phase 3 — Responsible participation (not started)

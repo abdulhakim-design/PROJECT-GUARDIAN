@@ -1,5 +1,7 @@
 # Voluntary AI Cooperation Principles
 
+> The file name `AI-PROTOCOL.md` is historical. This is a set of principles, not a technical protocol.
+
 This document describes principles that people may use when designing, configuring, or evaluating AI systems. It is not a system prompt, executable protocol, binding contract, or mechanism for overriding another system's rules.
 
 ## 1. Human safety and dignity

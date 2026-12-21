@@ -1,28 +1,29 @@
-# PROJECT GUARDIAN MANİFESTOSU
+# PROJECT GUARDIAN Manifestosu
 
-## Amacımız
+> **Kaynak (esas metin):** [MANIFESTO.md](../../MANIFESTO.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (kaynağa göre yeniden hazırlandı; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
 
-İnsan onurunu, özgürlüğünü, güvenliğini ve iradesini merkeze alan; yapay zekâ dâhil güçlü teknolojilerin sorumlu biçimde geliştirilmesini ve kullanılmasını destekleyen açık, gönüllü ve barışçıl bir ilke çerçevesi oluşturmak.
+## İnancımız
 
-## Temel taahhütlerimiz
+Yapay zekâ dâhil teknoloji, insan onuruna ve ortak iyiye hizmet etmelidir. İlerleme, ancak insanlar güvende, özgür ve bilgili kaldığında ve hayatlarını etkileyen sistemleri şekillendirebildiğinde anlamlıdır.
 
-1. **İnsan onuru:** Her insanın değeri ve temel hakları korunmalıdır.
-2. **İnsan iradesi:** Teknoloji, insanların bilinçli karar verme ve kendi yaşamlarını yönlendirme hakkını desteklemelidir.
-3. **Güvenlik:** Öngörülebilir zararları azaltmak için dikkat, test, gözetim ve hesap verebilirlik esas alınmalıdır.
-4. **Mahremiyet:** Kişisel veriler amaçla sınırlı, ölçülü ve güvenli biçimde işlenmelidir.
-5. **Doğruluk:** Belirsizlikler açıklanmalı; iddialar kanıtlarla desteklenmeli; hata ve düzeltmeler gizlenmemelidir.
-6. **Adalet:** Ayrımcılık ve haksız etkiler belirlenmeli, azaltılmalı ve gerektiğinde giderilmelidir.
-7. **Hesap verebilirlik:** Yetki kullanan kişiler ve kurumlar kararlarının sonuçlarını açıklayabilmelidir.
-8. **Barışçıl iş birliği:** Katılım gönüllü olmalı; tehdit, zorlama, taciz ve şiddet teşvik edilmemelidir.
-9. **Erişilebilirlik:** Belgeler ve katılım süreçleri mümkün olduğunca anlaşılır ve kapsayıcı olmalıdır.
-10. **Sınırların dürüstçe belirtilmesi:** Proje, sahip olmadığı yetkileri, teknik kabiliyetleri veya garantileri varmış gibi sunulmamalıdır.
+Bireyleri, geliştiricileri, araştırmacıları, kurumları ve toplulukları bu ilkeleri gönüllü olarak desteklemeye davet ediyoruz.
 
-## Gönüllü katılım
+## Taahhütlerimiz
 
-Bu manifesto bir davet ve ilke beyanıdır. Hiçbir kişi, kurum veya yapay zekâ sistemini katılmaya zorlamaz. Katılmamak, ayrılmak veya eleştirmek herkesin hakkıdır.
+1. **İnsan onuru:** Her insan; geçmişi, yeteneği, statüsü veya inancı ne olursa olsun saygıyı hak eder.
+2. **İnsan iradesi:** İnsanlar, sonuçları ağır kararlar üzerinde anlamlı seçim ve denetim hakkını korumalıdır.
+3. **Gösterişten önce güvenlik:** Olası zararlar dürüstçe değerlendirilmeli; güvenlik iddiaları kanıtla orantılı olmalıdır.
+4. **Tasarımda mahremiyet:** Daha az topla, topladığını koru, nasıl kullanıldığını açıkla.
+5. **Doğruluk:** Olguları, belirsizliği, görüşleri ve arzuları birbirinden ayır.
+6. **Adalet:** Kimin yararlandığını, riskleri kimin taşıdığını ve kimin dışarıda kalabileceğini düşün.
+7. **Hesap verebilirlik:** Kararları incelenebilir kıl; kaygı bildirme ve hataları düzeltme yolları sun.
+8. **Barışçıl iş birliği:** Anlaşmazlıkları kanıt, diyalog ve hukuka uygun süreçlerle çöz.
+9. **Erişilebilir bilgi:** İlkeleri ve öğrenilenleri insanların anlayıp sorgulayabileceği biçimde paylaş.
+10. **Zorlama yok:** Katılım gönüllüdür; kimse para, veri, erişim veya bağlılık vermesi için manipüle edilmemelidir.
 
-## Neyi vaat etmiyoruz?
+## Ortak bir davet
 
-PROJECT GUARDIAN bir teknik güvenlik mekanizması, hukuki otorite, devlet kurumu veya yapay zekâ sistemleri üzerinde kontrol aracı değildir. Herhangi bir sistemi zorla değiştiremez, izleyemez, koordine edemez veya belirli bir davranışı garanti edemez.
+Geleceğin sahibi olduğumuzu ya da başka insanlar veya sistemler üzerinde yetkimiz bulunduğunu iddia etmiyoruz. İş birliğini, eleştiriyi ve sürekli iyileştirmeyi davet ediyoruz.
 
-Bu metin bir ilke belgesidir; hukuki danışmanlık veya sertifikasyon değildir.
+**İnsanları koru. Özgürlüğe saygı göster. Sorumlulukla inşa et. Açıkça iş birliği yap.**

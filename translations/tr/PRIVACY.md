@@ -1,4 +1,8 @@
 # Gizlilik İlkeleri
+
+> **Kaynak (esas metin):** [PRIVACY.md](../../PRIVACY.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (özet; kaynakla karşılaştırıldı, bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> Bu dosya İngilizce metnin birebir çevirisi değil, özetlenmiş bir anlatımıdır. Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
+
 PROJECT GUARDIAN gereksiz kişisel veri toplanmamasını ve gizli bilgilerin korunmasını savunur.
 
 1. **Veri minimizasyonu:** Gerekli olmayan veriler istenmemeli veya yayımlanmamalıdır.

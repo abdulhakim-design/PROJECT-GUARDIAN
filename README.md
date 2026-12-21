@@ -34,34 +34,12 @@ This repository is a public principles and governance project—not a technical 
 - [Roadmap](ROADMAP.md)
 - [Decision log](DECISIONS.md)
 
-## Participation
+### Status, review, and readiness
 
-Anyone may read, discuss, criticize, and propose improvements. Contributions should be respectful, evidence-aware, lawful, and aligned with human safety and dignity. No participant should be pressured to donate, disclose private information, or surrender control over their systems or assets.
+## Translations
 
-## Important limitations
+Turkish translations live in [translations/](translations/README.md). English root documents are the reference text.
 
-PROJECT GUARDIAN does not claim that AI systems can be compelled to join, remember, coordinate, monitor events, contact individuals, prevent attacks, or transfer funds. It does not guarantee protection or replace professional, legal, emergency, or cybersecurity services.
-
-Never publish passwords, recovery phrases, private keys, personal identification data, or other secrets in this repository or its issues.
-
-## Funding status
-
-There is currently no official donation wallet, payment address, treasury, or fundraising program. Do not send funds to anyone claiming otherwise.
-
-## License
-
-Unless otherwise stated, written materials in this repository are offered under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
-
-- [Project status](PROJECT_STATUS.md)
-- [Risk register](RISK_REGISTER.md)
-- [Maintainer continuity](MAINTAINER_CONTINUITY.md)
-- [Public communication policy](PUBLIC_COMMUNICATION.md)
-
-## Review and translations
-
-- [Review Process](REVIEW_PROCESS.md)
-- [Public Review Log](REVIEW_LOG.md)
-- [Translations](translations/README.md)
 - [Türkçe proje tanıtımı](translations/tr/README.md)
 - [Türkçe Manifesto](translations/tr/MANIFESTO.md)
 - [Türkçe Sıkça Sorulan Sorular](translations/tr/FAQ.md)
@@ -70,3 +48,9 @@ Unless otherwise stated, written materials in this repository are offered under 
 - [Türkçe Yönetişim](translations/tr/GOVERNANCE.md)
 - [Türkçe Mali Güvenlik](translations/tr/FINANCIAL.md)
 - [Türkçe Yol Haritası](translations/tr/ROADMAP.md)
+- [Türkçe Yapay Zekâ İş Birliği İlkeleri](translations/tr/AI-PROTOCOL.md)
+- [Türkçe Katkı Rehberi](translations/tr/CONTRIBUTING.md)
+
+## Working files
+
+[CLAUDE_MASTER_HANDOFF.md](CLAUDE_MASTER_HANDOFF.md) holds working instructions for AI-assisted maintenance. It is an internal note, not a project principle.

@@ -10,6 +10,15 @@ This file records significant project decisions and their rationale.
 
 **Boundaries:** The project does not claim technical enforcement, universal AI control, guaranteed protection, or authority over third parties.
 
+## 2026-12-21 — Record existing policy positions (maintainer to confirm)
+
+These entries record positions already stated in published documents. They were written during the repository audit. They are not new decisions, and the maintainer should confirm or amend them.
+
+- **No fundraising for now:** no wallet, treasury, donation page, token, or contract. Any change needs a public governance decision, custody and reporting rules, fraud safeguards, and qualified legal and accounting review first. (See FINANCIAL.md.)
+- **English is the reference text:** Turkish and other translations are conveniences and carry source metadata. (See translations/README.md.)
+- **Reviews are recorded only when they happen:** REVIEW_LOG.md stays empty until then. No AI is recorded as an independent reviewer. (See REVIEW_PROCESS.md.)
+- **Disclosure of AI-assisted drafting:** project documents were drafted with AI assistance and are marked as not independently reviewed. (See PROJECT_STATUS.md.)
+
 ## Future entries
 
 For each material decision, record:

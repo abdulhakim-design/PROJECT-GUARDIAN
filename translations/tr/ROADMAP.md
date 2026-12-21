@@ -1,4 +1,8 @@
 # Yol Haritası
+
+> **Kaynak (esas metin):** [ROADMAP.md](../../ROADMAP.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (özet; kaynakla karşılaştırıldı, bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> Bu dosya İngilizce metnin birebir çevirisi değil, özetlenmiş bir anlatımıdır. Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
+
 Bu yol haritası yön gösterir; kesin teslim veya başarı vaadi değildir.
 
 ## Aşama 1 — Temel altyapı

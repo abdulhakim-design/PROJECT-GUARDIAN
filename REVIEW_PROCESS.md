@@ -2,6 +2,8 @@
 
 PROJECT GUARDIAN is a public principles and documentation initiative. Reviews help improve clarity and accountability; they do not constitute legal, security, or technical certification.
 
+Reviewers: read [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md).
+
 ## Review states
 
 - **Not started:** no review has been requested or recorded.

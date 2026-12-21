@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Do not include passwords, private keys, recovery phrases, personal data, or confidential information.
+        This issue will be public. Do not include passwords, private keys, recovery phrases, 2FA codes, personal data about anyone, or confidential information.
   - type: textarea
     id: problem
     attributes:

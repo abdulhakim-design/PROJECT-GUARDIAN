@@ -23,4 +23,6 @@ Any future funding activity must be separately proposed and documented before fu
 
 Never share a wallet seed phrase, recovery phrase, private key, password, or one-time authentication code. No legitimate project representative needs these secrets.
 
+Creating or holding a wallet, by anyone, does not authorize fundraising on behalf of the project.
+
 **There is no official PROJECT GUARDIAN donation wallet or payment address at this time.**
