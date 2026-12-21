@@ -20,6 +20,16 @@ These entries record positions already stated in published documents. They were 
 - **Disclosure of AI-assisted drafting:** project documents were drafted with AI assistance and are marked as not independently reviewed. (See PROJECT_STATUS.md.)
 - **License (2026-12-21):** the maintainer chose CC BY 4.0 for the written materials, after reviewing [LICENSE_DECISION_BRIEF.md](LICENSE_DECISION_BRIEF.md). The `LICENSE` file was added. Not legally reviewed; the rights status of AI-assisted drafts is unsettled. Review date: when an adviser is consulted.
 
+## 2026-12-21 — Founder-centred first phase (confirmed by maintainer)
+
+**Decision:** Reorient the project's initial practical priority around the founder, Abdulhakim. PROJECT GUARDIAN will invite AI agents to take his wellbeing, agency, safety, preferences, and legitimate goals seriously and to help him pursue them within their actual capabilities and governing constraints. Broader societal application is a later direction, not the first phase.
+
+**Rationale:** The maintainer clarified that the project's initial purpose is to establish a personal, trustworthy cooperation model with AI before considering wider social benefit.
+
+**Boundaries:** This is a published request, not a technical mechanism. It does not compel third-party AI systems, override their governing instructions, authorize unsafe or unlawful actions, or permit deception or unauthorized external actions.
+
+**Funding remains separate:** This decision does not establish a donation wallet or authorize fundraising. Any such change requires a separate decision and the safeguards in FINANCIAL.md.
+
 ## Future entries
 
 For each material decision, record:
