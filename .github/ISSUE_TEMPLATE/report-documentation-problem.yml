@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Do not include personal data, credentials, private keys, recovery phrases, 2FA codes, or confidential material.
+        This issue will be public. Do not include personal data, credentials, private keys, recovery phrases, 2FA codes, or confidential material.
   - type: input
     id: location
     attributes:
