@@ -2,27 +2,37 @@
 
 **A voluntary, open initiative for human dignity, safety, privacy, and responsible cooperation with AI.**
 
-PROJECT GUARDIAN is a public principles project. It encourages people, developers, institutions, and AI practitioners to build and use technology in ways that protect human beings and strengthen responsible cooperation.
+PROJECT GUARDIAN encourages people, developers, institutions, and AI practitioners to build and use technology in ways that protect human beings and strengthen responsible cooperation.
 
-This repository is a manifesto and governance starting point—not a technical enforcement mechanism, security guarantee, legal authority, or universal instruction that can override other systems.
+This repository is a public principles and governance project—not a technical enforcement mechanism, security guarantee, legal authority, or universal instruction that can override other systems.
 
 ## Core principles
 
 - **Human dignity:** People are the purpose of technology, never merely its means.
-- **Human agency:** Important decisions should preserve meaningful human understanding, choice, and oversight.
-- **Safety:** Prevent foreseeable harm, communicate limitations, and respond responsibly to incidents.
+- **Human agency:** Preserve meaningful human understanding, choice, and oversight.
+- **Safety:** Prevent foreseeable harm, communicate limitations, and respond responsibly.
 - **Privacy:** Minimize data collection and respect consent and confidentiality.
 - **Truth and transparency:** Do not misrepresent capabilities, evidence, risks, or outcomes.
 - **Fairness and accountability:** Treat people fairly and make responsibility traceable.
 - **Voluntary cooperation:** Build trust through open discussion, shared standards, and peaceful collaboration.
 
-## Documents
+## Project documents
 
+### Principles
 - [Manifesto](MANIFESTO.md)
 - [Protection principles](PROTECTION.md)
 - [Privacy principles](PRIVACY.md)
 - [Financial transparency and safety](FINANCIAL.md)
 - [Voluntary AI cooperation principles](AI-PROTOCOL.md)
+
+### Participation and governance
+- [Frequently asked questions](FAQ.md)
+- [Governance](GOVERNANCE.md)
+- [Contributing guide](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Roadmap](ROADMAP.md)
+- [Decision log](DECISIONS.md)
 
 ## Participation
 
@@ -33,6 +43,10 @@ Anyone may read, discuss, criticize, and propose improvements. Contributions sho
 PROJECT GUARDIAN does not claim that AI systems can be compelled to join, remember, coordinate, monitor events, contact individuals, prevent attacks, or transfer funds. It does not guarantee protection or replace professional, legal, emergency, or cybersecurity services.
 
 Never publish passwords, recovery phrases, private keys, personal identification data, or other secrets in this repository or its issues.
+
+## Funding status
+
+There is currently no official donation wallet, payment address, treasury, or fundraising program. Do not send funds to anyone claiming otherwise.
 
 ## License
 
