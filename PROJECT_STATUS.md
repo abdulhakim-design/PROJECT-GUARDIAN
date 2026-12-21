@@ -1,30 +1,32 @@
 # Project Status
-**Last updated:** 2026-12-21 (repository audit)  
-**Overall status:** Public documentation foundation published; external validation and community formation remain outstanding.
+**Last updated:** 2026-12-21 (founder-centred direction recorded)  
+**Overall status:** Public documentation foundation published; founder-centred first-phase direction recorded. External validation and implementation remain outstanding.
 
 ## Verified progress
 - Core principles, manifesto, protection, privacy, financial safety, and voluntary AI cooperation documents are published.
+- The manifesto and README now state that the first practical priority is the founder's wellbeing, agency, safety, preferences, and legitimate goals.
+- The decision log records the founder-centred first phase; broader societal application is a later direction.
+- A revised mission/scope draft describes this direction but remains a draft, not an adopted operational plan.
 - Governance, contribution, conduct, security, FAQ, roadmap, and decision-log documents are published.
 - Public review process and review-log template are published.
-- Turkish translations of README, manifesto, FAQ, protection, privacy, governance, financial safety, roadmap, AI cooperation principles, and contributing guide, code of conduct, and security policy are published (status: draft, not yet checked by an independent bilingual reviewer).
-- GitHub issue templates for proposals and documentation problems are present, with a configuration that points security and conduct concerns to private channels.
-- Reviewer guide, legal/financial question checklist, and pilot proposals are drafted (proposals only; none started).
-- The maintainer chose CC BY 4.0 for the written materials; the `LICENSE` file is added. No legal review of this choice has occurred.
-- A read-only documentation check (links, YAML, required files, translation metadata) is in the repository (`.github/workflows/docs-check.yml`). GitHub Actions run 50877918571 completed successfully; all reported job steps passed. This validates only the checks implemented in that workflow, not the substantive accuracy or safety of the documents.
+- Turkish translations of core documents are published (draft status; no independent bilingual review).
+- A read-only documentation check exists in `.github/workflows/docs-check.yml`. Earlier run 50877918571 passed its implemented checks; this does not validate the new commits or substantive accuracy.
 
 ## Not yet achieved
 - No independent external review has been completed or recorded.
+- No AI system has been verified to have read, adopted, remembered, or followed the manifesto.
+- No deployed software, technical AI integration, or demonstrated cross-system cooperation exists.
 - No established community, institutional partner, endorsement, or formal organization is claimed.
 - No legal opinion, security audit, certification, or compliance assessment has been completed.
 - No donation wallet, treasury, payment address, or fundraising program exists.
 - The documents were drafted with AI assistance; no independent human review of them has occurred.
-- No deployed software or technical AI integration exists.
 
 ## Priorities
-1. Complete document consistency and translation coverage.
-2. Invite voluntary, scoped external review.
-3. Publish findings and resulting changes transparently.
-4. Build participation gradually and safely.
-5. Assess legal and financial arrangements only if needed.
+1. Develop practical, honest guidance for founder-centred AI cooperation.
+2. Test the guidance without collecting unnecessary or sensitive personal data.
+3. Complete consistency and translation updates.
+4. Seek appropriately scoped independent review.
+5. Consider broader community benefit only as a later phase.
+6. Consider any financial arrangement separately, with safeguards and qualified advice.
 
 Status reports must distinguish completed work, work in progress, and plans.
