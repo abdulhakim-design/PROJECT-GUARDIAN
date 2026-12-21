@@ -1,6 +1,6 @@
 # PROJECT GUARDIAN
 
-> **Kaynak (esas metin):** [README.md](../../README.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (özet; kaynakla karşılaştırıldı, bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> **Kaynak (esas metin):** [README.md](../../README.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Güncelleme gerekli (İngilizce README sonradan değişti; bu özet henüz yenilenmedi; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
 > Bu dosya İngilizce metnin birebir çevirisi değil, özetlenmiş bir anlatımıdır. Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
 
 PROJECT GUARDIAN; insan onurunu, güvenliği, mahremiyeti, bireysel iradeyi, hesap verebilirliği, adaleti ve sorumlu yapay zekâ iş birliğini destekleyen gönüllü ve açık bir ilke-belgelendirme girişimidir.
@@ -33,6 +33,6 @@ Bu metin İngilizce ana belgelerin Türkçe bilgilendirme çevirisidir. Çeviril
 | MANIFESTO, FINANCIAL, AI-PROTOCOL, CONTRIBUTING | var | Taslak, kaynağa göre hazırlandı |
 | CODE_OF_CONDUCT, SECURITY | var | Taslak, kaynağa göre hazırlandı |
 | REVIEW_PROCESS, REVIEWER_GUIDE | var | Taslak, kaynağa göre hazırlandı |
-| LEGAL_FINANCIAL_READINESS, PILOT_PROPOSALS ve diğerleri | yok | Henüz çevrilmedi |
+| PROJECT_STATUS, RISK_REGISTER, LEGAL_FINANCIAL_READINESS, PILOT_PROPOSALS, MAINTAINER_CONTINUITY, PUBLIC_COMMUNICATION, DECISIONS, REVIEW_LOG, LICENSE_DECISION_BRIEF | yok | Henüz çevrilmedi (öncelik: PROJECT_STATUS, LEGAL_FINANCIAL_READINESS, PILOT_PROPOSALS) |
 
 Hiçbir çeviri bağımsız biçimde incelenmemiştir. İnceleme yapılırsa REVIEW_LOG.md dosyasına kaydedilir.
