@@ -2,28 +2,30 @@
 
 This roadmap is directional, not a promise of delivery.
 
-## Phase 1 — Foundation
+## Phase 1 — Foundation (published)
 - [x] Publish project overview and core principles.
 - [x] Publish protection, privacy, financial-safety, and voluntary AI cooperation principles.
 - [x] Establish contribution, conduct, governance, and security guidance.
+- [x] Publish FAQ, decision log, issue templates, review process, and project status.
 
-## Phase 2 — Clarity and review
-- [ ] Invite independent review of the manifesto and governance model.
-- [ ] Publish a public FAQ explaining the project's scope and limitations.
-- [ ] Review wording for accessibility and translation.
-- [ ] Create a transparent proposal and decision log.
+## Phase 2 — Clarity and review (partially complete)
+- [x] Publish a public FAQ explaining the project's scope and limitations.
+- [x] Create a transparent proposal and decision log.
+- [x] Publish Turkish introductory and core principle documents.
+- [x] Publish a public review process and review-log template.
+- [ ] Complete a cross-document consistency review.
+- [ ] Invite independent external reviewers; no independent review is yet recorded.
 
-## Phase 3 — Responsible participation
-- [ ] Define transparent maintainer succession and continuity procedures.
-- [ ] Establish a lightweight periodic review of principles.
-- [ ] Develop a process for documenting concerns and responses.
-- [ ] Explore partnerships only with clear consent, accountability, and no implied endorsement.
+## Phase 3 — Responsible participation (not started)
+- [ ] Define maintainer succession with community input.
+- [ ] Establish a six-monthly review of principles and risks.
+- [ ] Test the contribution and feedback process with actual participants.
+- [ ] Explore partnerships only with consent, accountability, and no implied endorsement.
 
-## Phase 4 — Future options (only if justified)
+## Phase 4 — Future options (conditional)
 - [ ] Assess whether a formal organization is needed, including legal and jurisdictional implications.
 - [ ] Assess any proposed funding model before accepting funds.
 - [ ] Consider technical tools only after a threat model, privacy review, and independent assessment.
 
 ## Guardrails
-
 No phase authorizes surveillance, coercion, unauthorized access, hidden coordination, or claims of universal AI control. No donations or cryptocurrency transfers are being solicited.
