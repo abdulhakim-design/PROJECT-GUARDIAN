@@ -10,7 +10,7 @@
 - GitHub issue templates for proposals and documentation problems are present, with a configuration that points security and conduct concerns to private channels.
 - Reviewer guide, legal/financial question checklist, and pilot proposals are drafted (proposals only; none started).
 - The maintainer chose CC BY 4.0 for the written materials; the `LICENSE` file is added. No legal review of this choice has occurred.
-- A read-only documentation check (links, YAML, required files, translation metadata) is in the repository (`.github/workflows/docs-check.yml`). It passed when run locally; it has not yet been observed running on GitHub.
+- A read-only documentation check (links, YAML, required files, translation metadata) is in the repository (`.github/workflows/docs-check.yml`). GitHub Actions run 50877918571 completed successfully; all reported job steps passed. This validates only the checks implemented in that workflow, not the substantive accuracy or safety of the documents.
 
 ## Not yet achieved
 - No independent external review has been completed or recorded.
