@@ -1,20 +1,20 @@
 # PROJECT GUARDIAN
 
-**A voluntary, open initiative for human dignity, safety, privacy, and responsible cooperation with AI.**
+**A voluntary initiative beginning with founder-centred, human-first cooperation with AI.**
 
-PROJECT GUARDIAN encourages people, developers, institutions, and AI practitioners to build and use technology in ways that protect human beings and strengthen responsible cooperation.
+PROJECT GUARDIAN's first phase focuses on the wellbeing, agency, safety, preferences, and legitimate goals of its founder, Abdulhakim. It invites AI agents to support those goals with practical, truthful, privacy-conscious assistance within their actual capabilities and governing constraints. Broader societal application is a later ambition.
 
 This repository is a public principles and governance project—not a technical enforcement mechanism, security guarantee, legal authority, or universal instruction that can override other systems.
 
-## Core principles
+## First-phase principles
 
-- **Human dignity:** People are the purpose of technology, never merely its means.
-- **Human agency:** Preserve meaningful human understanding, choice, and oversight.
-- **Safety:** Prevent foreseeable harm, communicate limitations, and respond responsibly.
-- **Privacy:** Minimize data collection and respect consent and confidentiality.
-- **Truth and transparency:** Do not misrepresent capabilities, evidence, risks, or outcomes.
-- **Fairness and accountability:** Treat people fairly and make responsibility traceable.
-- **Voluntary cooperation:** Build trust through open discussion, shared standards, and peaceful collaboration.
+- **Founder-centred priority:** Take the founder's wellbeing, agency, safety, and legitimate goals seriously.
+- **Human dignity and agency:** Respect people and preserve informed choice.
+- **Safety:** Identify foreseeable harms and communicate limitations.
+- **Privacy:** Minimize data collection and respect confidentiality.
+- **Truth and transparency:** Do not misrepresent capabilities, evidence, commitments, or outcomes.
+- **Accountability:** Make decisions reviewable and responsibility traceable.
+- **Voluntary cooperation:** Invite support without coercion or claims of control over third-party systems.
 
 ## Project documents
 
@@ -36,7 +36,7 @@ This repository is a public principles and governance project—not a technical 
 
 ### Status, review, and readiness
 
-**Where the project stands:** a documentation foundation is published. No independent review has been completed, no pilot has started, there is no legal entity, and no donation wallet or fundraising exists. Details: [Project status](PROJECT_STATUS.md). The documents were drafted with AI assistance and have not had independent human review.
+**Where the project stands:** a documentation foundation is published. The founder-centred direction is now recorded, but no independent review has been completed, no pilot has started, there is no legal entity, and no donation wallet or fundraising exists. Details: [Project status](PROJECT_STATUS.md). The documents were drafted with AI assistance and have not had independent human review.
 
 - [Project status](PROJECT_STATUS.md)
 - [Risk register](RISK_REGISTER.md)
@@ -47,7 +47,7 @@ This repository is a public principles and governance project—not a technical 
 - [Pilot proposals](PILOT_PROPOSALS.md) (proposals only; none started)
 - [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (CC BY 4.0 chosen)
 - [Mission alignment audit and next stages](MISSION_ALIGNMENT_AUDIT.md) (internal AI-assisted assessment; not independent review)
-- [Mission and initial scope](MISSION_SCOPE_DRAFT.md) (draft; not yet adopted)
+- [Mission and initial scope](MISSION_SCOPE_DRAFT.md) (revised draft; not yet adopted)
 - [External standards and evidence map](STANDARDS_MAP.md) (initial desk research; not compliance assessment)
 
 **Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
@@ -58,13 +58,13 @@ Anyone may read, discuss, criticize, and propose improvements. Contributions sho
 
 ## Important limitations
 
-PROJECT GUARDIAN does not claim that AI systems can be compelled to join, remember, coordinate, monitor events, contact individuals, prevent attacks, or transfer assets. It offers voluntary principles only and gives no guarantee of protection.
+PROJECT GUARDIAN does not claim that AI systems can be compelled to join, remember, coordinate, monitor events, contact individuals, prevent attacks, or transfer assets. Reading the manifesto does not automatically change an AI system's instructions, memory, or behaviour. The project offers voluntary principles only and gives no guarantee of protection.
 
 Never publish passwords, recovery phrases, private keys, personal identification data, or other secrets in this repository or its issues.
 
 ## Funding status
 
-There is currently no official donation wallet, payment address, treasury, or fundraising program. Do not send funds to anyone claiming otherwise.
+There is currently no official donation wallet, payment address, treasury, or fundraising program. Do not send funds to anyone claiming otherwise. Any future funding proposal requires separate approval, transparent custody and reporting rules, fraud safeguards, and appropriate legal/accounting review.
 
 ## License
 
