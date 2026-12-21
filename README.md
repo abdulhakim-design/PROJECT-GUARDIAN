@@ -47,6 +47,8 @@ This repository is a public principles and governance project—not a technical 
 - [Pilot proposals](PILOT_PROPOSALS.md) (proposals only; none started)
 - [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (CC BY 4.0 chosen)
 - [Mission alignment audit and next stages](MISSION_ALIGNMENT_AUDIT.md) (internal AI-assisted assessment; not independent review)
+- [Mission and initial scope](MISSION_SCOPE_DRAFT.md) (draft; not yet adopted)
+- [External standards and evidence map](STANDARDS_MAP.md) (initial desk research; not compliance assessment)
 
 **Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
 
