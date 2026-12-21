@@ -18,7 +18,7 @@ This roadmap is directional, not a promise of delivery.
 - [ ] Invite independent external reviewers; no independent review is yet recorded.
 
 ## Phase 3 — Responsible participation (not started)
-- [ ] Define maintainer succession with community input.
+- [ ] Define maintainer succession with community input (procedures drafted as proposals in [MAINTAINER_CONTINUITY.md](MAINTAINER_CONTINUITY.md); not adopted).
 - [ ] Establish a six-monthly review of principles and risks.
 - [ ] Test the contribution and feedback process with actual participants.
 - [ ] Explore partnerships only with consent, accountability, and no implied endorsement.

@@ -6,7 +6,7 @@
 - Core principles, manifesto, protection, privacy, financial safety, and voluntary AI cooperation documents are published.
 - Governance, contribution, conduct, security, FAQ, roadmap, and decision-log documents are published.
 - Public review process and review-log template are published.
-- Turkish translations of README, manifesto, FAQ, protection, privacy, governance, financial safety, roadmap, AI cooperation principles, and contributing guide are published (status: draft, not yet checked by an independent bilingual reviewer).
+- Turkish translations of README, manifesto, FAQ, protection, privacy, governance, financial safety, roadmap, AI cooperation principles, and contributing guide, code of conduct, and security policy are published (status: draft, not yet checked by an independent bilingual reviewer).
 - GitHub issue templates for proposals and documentation problems are present, with a configuration that points security and conduct concerns to private channels.
 - Reviewer guide, legal/financial question checklist, and pilot proposals are drafted (proposals only; none started).
 

@@ -50,6 +50,8 @@ Turkish translations live in [translations/](translations/README.md). English ro
 - [Türkçe Yol Haritası](translations/tr/ROADMAP.md)
 - [Türkçe Yapay Zekâ İş Birliği İlkeleri](translations/tr/AI-PROTOCOL.md)
 - [Türkçe Katkı Rehberi](translations/tr/CONTRIBUTING.md)
+- [Türkçe Davranış Kuralları](translations/tr/CODE_OF_CONDUCT.md)
+- [Türkçe Güvenlik Politikası](translations/tr/SECURITY.md)
 
 ## Working files
 
