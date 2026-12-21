@@ -46,6 +46,7 @@ This repository is a public principles and governance project—not a technical 
 - [Legal and financial readiness questions](LEGAL_FINANCIAL_READINESS.md) (questions for advisers, not advice)
 - [Pilot proposals](PILOT_PROPOSALS.md) (proposals only; none started)
 - [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (CC BY 4.0 chosen)
+- [Mission alignment audit and next stages](MISSION_ALIGNMENT_AUDIT.md) (internal AI-assisted assessment; not independent review)
 
 **Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
 
