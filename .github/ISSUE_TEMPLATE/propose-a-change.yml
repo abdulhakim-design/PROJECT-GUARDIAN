@@ -1,0 +1,46 @@
+name: Propose a change
+description: Suggest an improvement to PROJECT GUARDIAN principles or documentation
+title: "[Proposal]: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, private keys, recovery phrases, personal data, or confidential information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should be addressed?
+      description: Explain the issue or opportunity.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What change do you suggest?
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Benefits, risks, and affected groups
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources or supporting evidence
+      description: Add public links where useful.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have checked for duplicate issues.
+          required: true
+        - label: I have not included secrets or private information.
+          required: true
+        - label: This proposal is respectful and lawful.
+          required: true
