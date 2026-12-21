@@ -1,6 +1,6 @@
 # Licensing Decision Brief
 
-**Status: decision brief only. No license has been chosen or applied. The repository has no `LICENSE` file, so by default all rights are reserved by the authors and others have no clear permission to reuse, copy, or adapt the text.** Only the maintainer can choose. This brief is general information, not legal advice; see [LEGAL_FINANCIAL_READINESS.md](LEGAL_FINANCIAL_READINESS.md).
+**Status: decided. On 2026-12-21 the maintainer chose CC BY 4.0 and the `LICENSE` file was added. The text below is the comparison that preceded the decision. It is not legal advice and the open question about AI-assisted drafts remains.** This brief is general information, not legal advice; see [LEGAL_FINANCIAL_READINESS.md](LEGAL_FINANCIAL_READINESS.md).
 
 ## Why it matters
 The project is a set of public principles. Its aim is wide reuse and translation, but without a license people cannot be sure they may reuse the text. [CONTRIBUTING.md](CONTRIBUTING.md) currently says that no license has been chosen.
@@ -33,4 +33,4 @@ CC BY 4.0 fits the stated goals best (open reuse, translation, credit to the pro
 2. Should contributors' rights wording in [CONTRIBUTING.md](CONTRIBUTING.md) be updated at the same time?
 3. Ask an adviser first, or decide now and record it in [DECISIONS.md](DECISIONS.md)?
 
-Nothing will be applied until the maintainer answers.
+The maintainer chose option 1 (CC BY 4.0) in chat on 2026-12-21 after this brief. Asking an adviser remains advisable.

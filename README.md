@@ -45,7 +45,7 @@ This repository is a public principles and governance project—not a technical 
 - [Review process](REVIEW_PROCESS.md), [reviewer guide](REVIEWER_GUIDE.md), and [review log](REVIEW_LOG.md) (currently empty)
 - [Legal and financial readiness questions](LEGAL_FINANCIAL_READINESS.md) (questions for advisers, not advice)
 - [Pilot proposals](PILOT_PROPOSALS.md) (proposals only; none started)
-- [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (no license has been chosen yet)
+- [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (CC BY 4.0 chosen)
 
 **Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
 
@@ -65,7 +65,7 @@ There is currently no official donation wallet, payment address, treasury, or fu
 
 ## License
 
-No license has been chosen yet, so no reuse terms are granted. See the [licensing decision brief](LICENSE_DECISION_BRIEF.md).
+Unless otherwise stated, the written materials in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Credit PROJECT GUARDIAN, link the license, and mark any changes. The license grants no right to use the project name to imply endorsement. See the [licensing decision brief](LICENSE_DECISION_BRIEF.md).
 
 ## Translations
 

@@ -18,6 +18,7 @@ These entries record positions already stated in published documents. They were 
 - **English is the reference text:** Turkish and other translations are conveniences and carry source metadata. (See translations/README.md.)
 - **Reviews are recorded only when they happen:** REVIEW_LOG.md stays empty until then. No AI is recorded as an independent reviewer. (See REVIEW_PROCESS.md.)
 - **Disclosure of AI-assisted drafting:** project documents were drafted with AI assistance and are marked as not independently reviewed. (See PROJECT_STATUS.md.)
+- **License (2026-12-21):** the maintainer chose CC BY 4.0 for the written materials, after reviewing [LICENSE_DECISION_BRIEF.md](LICENSE_DECISION_BRIEF.md). The `LICENSE` file was added. Not legally reviewed; the rights status of AI-assisted drafts is unsettled. Review date: when an adviser is consulted.
 
 ## Future entries
 

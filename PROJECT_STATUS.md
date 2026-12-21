@@ -9,7 +9,7 @@
 - Turkish translations of README, manifesto, FAQ, protection, privacy, governance, financial safety, roadmap, AI cooperation principles, and contributing guide, code of conduct, and security policy are published (status: draft, not yet checked by an independent bilingual reviewer).
 - GitHub issue templates for proposals and documentation problems are present, with a configuration that points security and conduct concerns to private channels.
 - Reviewer guide, legal/financial question checklist, and pilot proposals are drafted (proposals only; none started).
-- A licensing decision brief is drafted; no license has been chosen or applied.
+- The maintainer chose CC BY 4.0 for the written materials; the `LICENSE` file is added. No legal review of this choice has occurred.
 - A read-only documentation check (links, YAML, required files, translation metadata) is in the repository (`.github/workflows/docs-check.yml`). It passed when run locally; it has not yet been observed running on GitHub.
 
 ## Not yet achieved
@@ -18,7 +18,6 @@
 - No legal opinion, security audit, certification, or compliance assessment has been completed.
 - No donation wallet, treasury, payment address, or fundraising program exists.
 - The documents were drafted with AI assistance; no independent human review of them has occurred.
-- The maintainer has not yet chosen a license.
 - No deployed software or technical AI integration exists.
 
 ## Priorities

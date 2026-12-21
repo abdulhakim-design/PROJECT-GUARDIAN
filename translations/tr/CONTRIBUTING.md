@@ -50,6 +50,6 @@ Her öneri, kısa bir gerekçeyle kaydedilen dört sonuçtan biriyle biter:
 
 Değerlendirmede misyona uygunluk, kanıt, riskler (kötüye kullanım ve mahremiyet dahil), açıklık ve projenin destekleyemeyeceği iddiaların eklenip eklenmeyeceği gözetilir.
 
-## Lisans
+## Lisan
 
-Henüz bir lisans seçilmemiştir (bkz. [LICENSE_DECISION_BRIEF.md](../../LICENSE_DECISION_BRIEF.md), İngilizce). Bakım sorumlusu seçene kadar herhangi bir yeniden kullanım izni varsaymayın. Katkı sunarak, katkıyı gönderme hakkına sahip olduğunuzu ve katkının sonradan seçilecek lisansla dağıtılabileceğini kabul edersiniz; aksini açıkça belirtip bakım sorumluları kabul etmedikçe.
+Yazılı materyaller CC BY 4.0 lisansı altındadır (bkz. [LICENSE](../../LICENSE)). Katkı sunarak, katkıyı gönderme hakkına sahip olduğunuzu ve katkının CC BY 4.0 ile dağıtılabileceğini kabul edersiniz; aksini açıkça belirtip bakım sorumluları kabul etmedikçe.
