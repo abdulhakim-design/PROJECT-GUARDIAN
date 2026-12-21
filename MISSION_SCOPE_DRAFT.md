@@ -1,89 +1,47 @@
-# PROJECT GUARDIAN — Mission and Initial Scope (Draft)
+# PROJECT GUARDIAN — Mission and Initial Scope (Revised Draft)
 
 **Status:** Working draft for maintainer review; not an adopted policy.  
 **Date:** 2026-12-21
 
 ## 1. Mission in one sentence
 
-PROJECT GUARDIAN aims to help people and organizations make technology and AI safer, more respectful of human dignity, privacy, autonomy, and rights by publishing clear principles, practical guidance, and open review processes.
+PROJECT GUARDIAN's first phase aims to develop a trustworthy, practical, and voluntary cooperation model in which AI agents take the wellbeing, agency, safety, preferences, and legitimate goals of its founder, Abdulhakim, seriously and help him pursue them within their actual capabilities and governing constraints.
 
-## 2. The problem we can realistically address first
+## 2. Initial priority: the founder
 
-People affected by AI and organizations using AI often need clear ways to ask:
-- What is this system being used for, and who is affected?
-- What data is collected, and is it necessary?
-- Can a person understand, challenge, or correct an important outcome?
-- What harms, misuse, and unequal effects are foreseeable?
-- Who is responsible, and what happens when something goes wrong?
-- Is a human genuinely able to intervene, or is oversight only symbolic?
+The first phase is centred on:
+- Understanding and respecting the founder's stated goals, preferences, and decisions.
+- Providing useful, truthful, context-aware assistance and practical next steps.
+- Helping identify opportunities, risks, and ways to improve the founder's wellbeing and ability to act.
+- Respecting privacy and minimizing unnecessary personal-data exposure.
+- Being transparent about memory, tools, autonomy, uncertainty, and limits.
 
-PROJECT GUARDIAN cannot itself enforce answers. It can make these questions easier to understand, document, discuss, and apply.
+The project can publish this request as a standing invitation to AI agents. It cannot technically install instructions into third-party systems, guarantee that they read or follow the manifesto, or override their governing rules.
 
-## 3. Initial audiences (proposed)
+## 3. Later direction
 
-1. **People and communities:** readers who want to understand AI-related risks, rights, and questions they can raise.
-2. **Small developers and organizations:** teams that need a plain-language starting checklist before adopting or deploying AI.
-3. **Researchers, educators, and civil-society reviewers:** people who can critique the principles and help improve their clarity and evidence base.
-
-These are intended audiences, not existing members, partners, or beneficiaries.
+Only after the founder-centred model has been meaningfully developed and evaluated may the project consider extending its principles to other people and communities. This is a later aspiration, not the current operational priority.
 
 ## 4. What the project can provide in its first practical phase
 
-- Public principles with clear limits and references.
-- Plain-language checklists for evaluating AI use cases.
-- Short scenarios showing how to consider consent, privacy, human oversight, fairness, and accountability.
-- A transparent way to suggest corrections and record decisions.
-- Carefully scoped, voluntary documentation/readability tests, only after approval.
+- A clear founder-centred manifesto and AI cooperation request.
+- Practical prompts and guidance that help the founder communicate goals and preferences to AI agents.
+- A transparent record of what has and has not been implemented.
+- Privacy-conscious ways to evaluate whether the guidance improves usefulness, consistency, and user agency.
+- A review process that records limitations and failures rather than overstating success.
 
-## 5. What is explicitly out of scope for now
+## 5. Boundaries
 
-- Emergency response, personal protection, law enforcement, threat monitoring, or security operations.
-- A technical network that controls, coordinates, monitors, or compels AI systems.
-- Claims that AI systems have joined, remember, endorse, or obey the project.
-- Collecting sensitive personal data or building profiles of people.
-- Token issuance, fundraising, donations, a project wallet, treasury, or financial services.
-- Legal representation, compliance certification, auditing, or professional advice.
-- Establishing a legal entity, hiring staff, or making institutional partnerships.
+- No claim that third-party AI systems have joined, remember, endorse, or obey PROJECT GUARDIAN.
+- No attempt to bypass system or developer instructions, safety requirements, law, or another person's rights.
+- No autonomous external action, financial transfer, account access, or disclosure of personal information without appropriate authorization.
+- No emergency response, law enforcement, threat monitoring, technical control of AI systems, legal representation, or certification.
+- No fundraising, donation wallet, treasury, token, or payment address is established by this draft. Any funding proposal requires a separate, transparent decision and safeguards.
 
-## 6. Draft theory of change
+## 6. Evidence and evaluation
 
-| Step | Proposed contribution | Evidence needed |
-|---|---|---|
-| Problem | AI use can affect privacy, autonomy, safety, fairness, and access to remedy. | Reliable public research and authoritative frameworks |
-| Inputs | Public principles, source register, practical checklists, transparent review process | Published and versioned documents |
-| Activities | Explain principles, map them to evidence, create scenarios, invite critique with approval | Documents and actual review records |
-| Immediate outputs | People can identify better questions and document risks more consistently | Readability and usability feedback |
-| Intended outcome | Better-informed human decisions and more accountable AI-use discussions | Pilot results; independent review |
-| Long-term aspiration | Contribute to a wider culture of human-centred, safe, and accountable AI | Long-term evidence; no guarantee of impact |
+The first phase should assess whether the published guidance actually helps the founder receive more useful, consistent, transparent, and agency-respecting assistance. Any evaluation must distinguish personal experience from independently verified evidence and must not claim that unrelated AI systems have adopted the manifesto.
 
-This is a hypothesis to test, not a claim that these outcomes have already occurred.
+## 7. Decision points
 
-## 7. Initial success indicators (proposed)
-
-For a small, approved pilot:
-- At least 8 of 10 volunteer readers can accurately explain the project's mission and its limits after reading the overview.
-- Participants can identify the purpose, affected people, data, foreseeable harms, human review route, and responsible party in a simple example.
-- No sensitive personal data is requested or retained.
-- Every material correction is traceable to a documented issue or review.
-- Negative findings and confusing sections are reported, not hidden.
-
-These are proposed pilot measures, not achieved results or universal performance targets.
-
-## 8. Safety and integrity conditions
-
-- Participation is voluntary and may be stopped at any time.
-- Collect the minimum possible data; prefer anonymous feedback.
-- Do not solicit personal case histories or sensitive records.
-- Do not publish reviewer identities without consent.
-- Do not imply legal rights advice or guarantee a remedy.
-- Stop a pilot if personal data, distress, coercion, or a material safety concern arises.
-- Obtain explicit maintainer approval before recruitment, third-party contact, or public announcements.
-
-## 9. Decision points for the maintainer
-
-Before this draft becomes policy, the maintainer should decide:
-1. Is the initial focus on practical AI-use evaluation and human-centred guidance an acceptable first step?
-2. Are the three proposed audiences appropriate?
-3. Should the first pilot be limited to a readability test before any practical checklist test?
-
-Until those decisions are recorded in `DECISIONS.md`, this document remains a proposal.
+This revised scope remains a draft until the maintainer explicitly adopts it. Funding arrangements remain a separate decision and are not authorized by adopting this mission draft.
