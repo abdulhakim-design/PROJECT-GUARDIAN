@@ -52,6 +52,11 @@ There is currently no official donation wallet, payment address, treasury, or fu
 
 Unless otherwise stated, written materials in this repository are offered under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
 
+- [Project status](PROJECT_STATUS.md)
+- [Risk register](RISK_REGISTER.md)
+- [Maintainer continuity](MAINTAINER_CONTINUITY.md)
+- [Public communication policy](PUBLIC_COMMUNICATION.md)
+
 ## Review and translations
 
 - [Review Process](REVIEW_PROCESS.md)
@@ -60,3 +65,8 @@ Unless otherwise stated, written materials in this repository are offered under 
 - [Türkçe proje tanıtımı](translations/tr/README.md)
 - [Türkçe Manifesto](translations/tr/MANIFESTO.md)
 - [Türkçe Sıkça Sorulan Sorular](translations/tr/FAQ.md)
+- [Türkçe Koruma İlkeleri](translations/tr/PROTECTION.md)
+- [Türkçe Gizlilik İlkeleri](translations/tr/PRIVACY.md)
+- [Türkçe Yönetişim](translations/tr/GOVERNANCE.md)
+- [Türkçe Mali Güvenlik](translations/tr/FINANCIAL.md)
+- [Türkçe Yol Haritası](translations/tr/ROADMAP.md)
