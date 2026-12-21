@@ -36,6 +36,19 @@ This repository is a public principles and governance project—not a technical 
 
 ### Status, review, and readiness
 
+**Where the project stands:** a documentation foundation is published. No independent review has been completed, no pilot has started, there is no legal entity, and no donation wallet or fundraising exists. Details: [Project status](PROJECT_STATUS.md). The documents were drafted with AI assistance and have not had independent human review.
+
+- [Project status](PROJECT_STATUS.md)
+- [Risk register](RISK_REGISTER.md)
+- [Maintainer continuity](MAINTAINER_CONTINUITY.md) (proposals, not adopted policy)
+- [Public communication and claims policy](PUBLIC_COMMUNICATION.md)
+- [Review process](REVIEW_PROCESS.md), [reviewer guide](REVIEWER_GUIDE.md), and [review log](REVIEW_LOG.md) (currently empty)
+- [Legal and financial readiness questions](LEGAL_FINANCIAL_READINESS.md) (questions for advisers, not advice)
+- [Pilot proposals](PILOT_PROPOSALS.md) (proposals only; none started)
+- [Licensing decision brief](LICENSE_DECISION_BRIEF.md) (no license has been chosen yet)
+
+**Contribute without code:** see [Contributing without code](CONTRIBUTING.md#contributing-without-code).
+
 ## Translations
 
 Turkish translations live in [translations/](translations/README.md). English root documents are the reference text.

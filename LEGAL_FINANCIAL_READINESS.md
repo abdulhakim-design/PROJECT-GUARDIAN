@@ -21,7 +21,7 @@ Ask a licensed lawyer (avukat) and an accountant or financial adviser (mali mü�
 - What fraud and impersonation safeguards are expected?
 
 ## 4. Intellectual property
-- Does CC BY 4.0 work for the written materials? Who holds the rights to AI-assisted drafts?
+- No license has been chosen yet ([LICENSE_DECISION_BRIEF.md](LICENSE_DECISION_BRIEF.md)). Which license suits the written materials in Türkiye? Who holds the rights to AI-assisted drafts?
 - How should contributor rights and attribution be handled?
 
 ## 5. Partnerships and communication

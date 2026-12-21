@@ -43,4 +43,4 @@ Nobody will ask you for money, wallet details, or access to your accounts.
 
 Contributions may be discussed, revised, accepted, deferred, or declined (see [GOVERNANCE.md](GOVERNANCE.md)). Submitting a contribution does not guarantee acceptance or confer ownership or governance rights.
 
-By contributing, you agree that your contribution may be distributed under the repository's stated license, unless you clearly state otherwise and the maintainers agree.
+No license has been chosen yet (see [LICENSE_DECISION_BRIEF.md](LICENSE_DECISION_BRIEF.md)). Until the maintainer chooses one, do not assume any reuse terms. By contributing, you confirm that you have the right to submit your contribution, and you accept that it may be distributed under the license the maintainer later chooses, unless you clearly state otherwise and the maintainers agree.
