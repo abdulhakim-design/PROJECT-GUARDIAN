@@ -1,6 +1,6 @@
 # PROJECT GUARDIAN Manifestosu
 
-> **Kaynak (esas metin):** [MANIFESTO.md](../../MANIFESTO.md) · **Kaynak revizyonu:** 6eab987 (2026-12-21) · **Çeviri durumu:** Taslak (kaynağa göre yeniden hazırlandı; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
+> **Kaynak (esas metin):** [MANIFESTO.md](../../MANIFESTO.md) · **Kaynak revizyonu:** 9f4dabd (2026-12-21) · **Çeviri durumu:** Taslak (kaynağa göre yeniden hazırlandı; bağımsız inceleme yok) · **Düzeltme:** ["Report a documentation problem" formu](https://github.com/abdulhakim-design/PROJECT-GUARDIAN/issues/new/choose).
 > Bu çeviri sertifikalı değildir; farklılık hâlinde İngilizce metin esastır.
 
 ## İnancımız
